@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f8ff;
+    margin: 20px;
+}
+
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+p {
+    color: #333;
+    font-size: 16px;
+}
+
+.special-heading {
+    color: green;
+}
+
+.highlight {
+    background-color: yellow;
+}
+
+#unique-heading {
+    color: red;
+}
+
+div {
+    background-color: lightblue;
+    padding: 15px;
+    margin: 10px 0;
+}
+
+.box {
+    background-color: lightgreen;
+}
+
+h2, h3, button {
+    font-family: Arial, sans-serif;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: navy;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.parent p {
+    color: blue;
+}
+
+.parent > p {
+    background-color: lightyellow;
+}
+
+h3 ~ p {
+    border-left: 4px solid green;
+    padding: 5px;
+}
+
+h3 + p {
+    color: red;
+    font-weight: bold;
+}
+
+.hover-btn:hover {
+    background-color: green;
+}
+
+.active-btn:active {
+    background-color: orange;
+    transform: scale(0.95);
+}
+
+input:focus {
+    outline: 2px solid blue;
+    background-color: lightyellow;
+}
+
+.subject-list li:first-child {
+    color: red;
+}
+
+.subject-list li:last-child {
+    color: green;
+}
+
+.subject-list li:nth-child(3) {
+    background-color: yellow;
+}
+
+input:checked {
+    accent-color: green;
+}
+
+button:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+}
+
+.before-after::before {
+    content: "START: ";
+    color: green;
+    font-weight: bold;
+}
+
+.before-after::after {
+    content: " :END";
+    color: red;
+    font-weight: bold;
+}
+
+.first-letter::first-letter {
+    color: red;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.first-line::first-line {
+    color: blue;
+    font-weight: bold;
+}
+
+::selection {
+    background-color: yellow;
+    color: red;
+}
+
+input::placeholder {
+    color: gray;
+    font-style: italic;
+}
