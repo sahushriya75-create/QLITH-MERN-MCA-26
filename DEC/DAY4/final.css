@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    border: 1px solid red;
+}
+
+#container {
+    border: 1px solid red;
+    background: red;
+    /* background-image: url(./image.png); */
+    background-repeat: no-repeat;
+    background-position: top;
+}
+
+#container h1 {
+    color: white;
+    text-align: center;
+    font-size: 100px;
+}
+
+#container{
+    text-align: center;
+    color: whitesmoke;
+}
+
+
+#gradient-conic {
+    width: 94vmin;
+    height: 100vmin;
+    border-radius: 50%;
+
+    background: radial-gradient(circle, #ffc603, #fea501, #9dca9d, rgb(77, 107, 215), #930ae2, hsl(278, 100%, 43%));
+}
+
+
