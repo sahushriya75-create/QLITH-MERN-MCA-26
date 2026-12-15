@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    /* thickness style color  */
+    border: 1px solid red; 
+
+    border-width: 5px;
+    border-style: solid;
+    border-style: dashed;
+    border-style: dotted;
+    border-style: double;
+    border-style: groove;
+    border-style: inset;
+    border-style: outset;
+    /* border-style: none;  */
+
+    border-color: red;
+    /* padding: 5px; */
+    /* padding-left: 15px; */
+    /* padding-right: 15px; */
+    /* padding-top: 15px; */
+    /* padding-bottom: 15px; */
+    /* padding: 10px 15px 20px 5px; */
+    /* padding: 15px 25px 5px; */
+    /* padding: 10px 30px; */
+    padding: 5px;
+
+    /* margin: 20px; */
+    /* margin: 10px 20px; */
+    /* margin: 10px 20px 5px; */
+    /* margin: 30px 20px 10px 5px; */
+    margin-top: -20px;
+}
+
+.shadow-container{
+    border: 1px solid red;
+    height: 100px;
+    width: 150px;
+    /* box-shadow: horizantal vertical blur spared color; */
+    /* box-shadow: 5px 5px 10px red; */
+    /* box-shadow: insert 5px 5px 15px blue; */
+     /* box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px; */
+     box-shadow: rgba(240, 46, 170, 0.4) 5px 5px, rgba(240, 46, 170, 0.3) 10px 10px, rgba(240, 46, 170, 0.2) 15px 15px, rgba(240, 46, 170, 0.1) 20px 20px, rgba(240, 46, 170, 0.05) 25px 25px;
+}
+
+.unit-container{
+    border: 1px solid red;
+    /* width: 150px; */
+    /* width: 50%; */
+    width: 50vw;
+    height: 100vh;
+}
+
+.em-clss{
+    font-size: 20px;
+}
+
+.em-clss p{
+    font-size: 5em;
+}
+
+.rem-clss{
+    font-size: 2rem;
+}
