@@ -1,0 +1,127 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.flex-container{
+    border: 1px solid red;
+    background-color: palevioletred;
+    display: flex;
+   
+    /* flex-direction: row;
+    flex-direction: column;
+    flex-direction: row-reverse; */
+    /* flex-direction: column-reverse; */
+
+    /* justify-content: flex-start;
+    justify-content: flex-end;
+    justify-content: space-around;
+    justify-content: space-between;
+    justify-content: space-evenly;
+    justify-content: center; */
+
+    /* height: 500px;
+    align-items: center;
+    align-items: baseline;
+    align-items: end;  */
+
+    flex-wrap: nowrap;
+    flex-wrap: wrap;
+    flex-wrap: wrap-reverse;
+
+    row-gap: 20px;
+    column-gap: 5px;
+
+    gap: 20px 5px;
+    gap: 5px;
+}
+
+.flex-cointer-child{
+    border: 1px solid green;
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+}
+
+.grow-container{
+    border: 2px solid green;
+    background-color: peachpuff;
+    display: flex;
+}
+
+.grow-child-container{
+    height: 100px;
+    width: 100px;
+    border: 1px solid red;
+}
+
+.grow-child-container:first-child{
+    background-color: yellowgreen;
+    flex-grow: 1;
+}
+
+.grow-child-container:nth-child(2){
+    background-color: peru;
+    flex-grow: 4;
+}
+
+.grow-child-container:last-child{
+    background-color: powderblue;
+    flex-grow: 1;
+}
+
+.srink-container{
+    border: 1px solid red;
+    background-color: aquamarine;
+    display: flex;
+}
+
+.srink-child-container{
+    border: 1px solid green;
+    height: 100px;
+    width: 100px;
+}
+
+.srink-child-container:first-child{
+    background-color: yellow;
+    flex-shrink: 1;
+}
+
+.srink-child-container:nth-child(2){
+    background-color: paleturquoise;
+    flex-shrink: 2;
+}
+
+.srink-child-container:last-child{
+    background-color: pink;
+    flex-shrink: 1;
+}
+
+.order-container{
+    border: 1px solid red;
+    background-color: aquamarine;
+    display: flex;
+}
+
+.order-child-container{
+    height: 100px;
+    width: 100px;
+}
+
+.order-child-container:first-child{
+    background-color: yellowgreen;
+    order: 1;
+}
+
+.order-child-container:nth-child(2){
+    background-color: palevioletred;
+    order: 5;
+}
+
+.order-child-container:last-child{
+    background-color: powderblue;
+    order: 3;
+}
+
+
+
